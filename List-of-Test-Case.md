@@ -5,10 +5,9 @@
 | TCM03 | testMakeCoffee | 
 | TCM04 | testExceedAddRecipe | 
 | TCM05 | testAddAmountInventory | 
-| TCM06 | testAddPositiveInventory | 
-| TCM07 | testInventoryReduce | 
-| TCM08 | testDeleteRecipe | 
-| TCM09 | testDeleteNotExistRecipe | 
-| TCM10 | testAddRecipe | 
-| TCM11 | testAddExistRecipe | 
-| TCM12 | testFullOrderCoffee | 
+| TCM06 | testInventoryReduce | 
+| TCM07 | testDeleteRecipe | 
+| TCM08 | testDeleteNotExistRecipe | 
+| TCM09| testAddRecipe | 
+| TCM10 | testAddExistRecipe | 
+| TCM11 | testFullOrderCoffee | 
