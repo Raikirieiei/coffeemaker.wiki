@@ -16,3 +16,4 @@
 | TCM14 | testAddAlphabetMilk | 
 | TCM15 | testAddAlphabetSugar| 
 | TCM16 | testAddAlphabetChocolate | 
+| TCM17 | testFullOrderCoffeeWithMock | 
